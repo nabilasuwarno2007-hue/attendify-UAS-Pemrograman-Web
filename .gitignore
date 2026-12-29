@@ -1,0 +1,11 @@
+.env
+.env.*
+!.env.example
+
+app/config/secrets.php
+app/config/database.local.php
+vendor/
+.DS_Store
+Thumbs.db
+app/config/google.local.php
+test_connection.php
