@@ -42,42 +42,17 @@ Administrator dapat mengelola data akademik, sedangkan mahasiswa dapat melihat i
 - PHP
 - MySQL / MariaDB
 - HTML5
-- CSS3
+- CSS
 - JavaScript
 - Apache Web Server
 - XAMPP
 - Visual Studio Code
+- Google OAuth 2.0 
+- InfinityFree 
+- Composer 
 
-## 4. Struktur Direktori
 
-```text
-attendify/
-│
-├── app/
-│   ├── config/
-│   ├── controllers/
-│   ├── models/
-│   └── views/
-│       ├── admin/
-│       ├── auth/
-│       ├── layouts/
-│       └── student/
-│
-├── public/
-│   └── assets/
-│       ├── css/
-│       ├── js/
-│       └── images/
-│
-├── routes/
-│   └── web.php
-│
-├── .htaccess
-├── index.php
-└── README.md
-```
-
-## 5. Instalasi dan Menjalankan Aplikasi
+## 4. Instalasi dan Menjalankan Aplikasi
 
 1. Install XAMPP pada komputer.
 2. Aktifkan Apache dan MySQL.
@@ -93,8 +68,8 @@ attendify/
 6. Sesuaikan konfigurasi database pada folder `app/config/`.
 7. Buka browser dan akses aplikasi:
    - Lokal: `http://localhost/attendify/login`
-   - Hosting: `[Masukkan URL Attendify setelah berhasil di-hosting]`
-## 6. Sistem Login
+   - Hosting: `[https://myattendify.great-site.net/attendify/]`
+## 5. Sistem Login
 
 Attendify memiliki dua role pengguna:
 
@@ -112,7 +87,7 @@ Akun pengujian:
 
 **Catatan:** Ganti informasi akun di atas dengan akun demo yang memang disiapkan untuk pengujian. Jangan cantumkan password pribadi.
 
-## 7. Konsep Pemrograman
+## 6. Konsep Pemrograman
 
 Pengembangan Attendify menerapkan:
 
@@ -120,4 +95,9 @@ Pengembangan Attendify menerapkan:
 - **Modular Programming:** Memisahkan kode ke dalam controller, model, view, dan konfigurasi.
 - **Routing Application:** Menggunakan routing untuk mengatur navigasi halaman melalui file `routes/web.php` dan `.htaccess`.
 - **Database Management:** Menggunakan MySQL/MariaDB untuk menyimpan dan mengelola data aplikasi.
+
+## 7. Laporan Dokumentasi Project
+
+Link Drive : https://drive.google.com/file/d/1kIbJaAM0m0iIbUkR_BxBeJuOHALFsL3r/view?usp=sharing
+
 
